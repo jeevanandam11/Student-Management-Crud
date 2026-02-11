@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="ISO-8859-1" />
+    <title>Insert title here</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <center>
+      <h1 class="heading">Add New User</h1>
+      <form action="adduser.jsp" >
+        <table border="1" class="userformtable">
+          <tr class="trr">
+            <td class="trr">Name:</td>
+            <td>
+              <input type="text" name="name" style="width: 97%" />
+            </td>
+          </tr>	
+          <tr class="trr">
+            <td class="trr">Email:</td>
+            <td><input type="email" name="email" style="width: 97%" /></td>
+          </tr>
+          <tr class="trr">
+            <td class="trr">Gender:</td>
+            <td>
+              <input type="radio" name="gender" value="male" />Male
+              <input type="radio" name="gender" value="female" />Female
+            </td>
+          </tr>
+          <tr class="trr">
+            <td class="trr">Address:</td>
+            <td><input type="text" name="address" style="width: 97%" /></td>
+          </tr>
+          <tr class="trr">
+            <td class="trr">Country:</td>
+            <td>
+              <select name="country" id="">
+                <option>India</option>
+                <option>Australia</option>
+                <option>Uk</option>
+                <option>USA</option>
+                <option>Pakistan</option>
+                <option>Africa</option>
+                <option>Others</option>
+              </select>
+            </td>
+          </tr>
+        </table>
+        <br />
+        <input type="submit" value="adduser" class="inputs" />
+      </form>
+      <br />
+      <a href="view.jsp"><button type="button" class="inputs">View all Records</button></a>
+    </center>
+  </body>
+</html>

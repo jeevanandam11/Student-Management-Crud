@@ -1,0 +1,32 @@
+body {
+  background: rgba(255, 252, 209, 0.997);
+}
+.heading {
+  margin-top: 220px;
+}
+.adduser {
+  margin: 20px;
+}
+.viewusers {
+  margin: 20px;
+}
+.hb {
+  width: 6rem;
+  height: 2rem;
+  border-radius: 2rem;
+  background: whitesmoke;
+}
+.userformtable {
+  background: whitesmoke;
+  width: 20rem;
+  padding: 2px;
+}
+.trr {
+  padding: 3px;
+}
+.inputs {
+  width: 6rem;
+  height: 2.2rem;
+  border-radius: 2rem;
+  background: whitesmoke;
+}
